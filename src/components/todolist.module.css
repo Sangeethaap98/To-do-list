@@ -1,0 +1,12 @@
+.list{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,1);
+    width: 500px;
+    margin: 0 auto;
+    padding: 2px;
+    margin-top: 50px;
+    font-family:'Times New Roman';
+    font-size: 5px;
+
+}
